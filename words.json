@@ -930,6 +930,21 @@
         {"word": "equatorial", "syllables": "e-qua-to-ri-al", "definition": "near the equator, where the climate is usually hot and rainy", "sentence": "Cacao trees only grow well in equatorial regions such as Ghana, Ecuador and Indonesia."},
         {"word": "exquisite", "syllables": "ex-qui-site", "definition": "extremely beautiful, delicate or finely made", "sentence": "The chocolatier decorated each truffle with an exquisite gold swirl."}
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "words": [
+        {"word": "subterranean", "syllables": "sub-ter-ra-ne-an", "definition": "existing or happening under the surface of the earth", "sentence": "Vancouver's new subway runs through subterranean tunnels beneath Broadway."},
+        {"word": "impermeable", "syllables": "im-per-me-a-ble", "definition": "not letting water or other liquids pass through", "sentence": "The tunnel's concrete lining has to be impermeable so river water can't leak in."},
+        {"word": "conveyor", "syllables": "con-vey-or", "definition": "a moving belt or machine that carries things from one place to another", "sentence": "A long conveyor carried the broken rock out of the tunnel day and night."},
+        {"word": "cylindrical", "syllables": "cy-lin-dri-cal", "definition": "shaped like a tube, with round ends and straight sides", "sentence": "The tunnel boring machine carved a perfectly cylindrical hole through the mountain."},
+        {"word": "alignment", "syllables": "a-lign-ment", "definition": "the arrangement of things in a straight line or in the correct position", "sentence": "Surveyors checked the tunnel's alignment with lasers so the two halves would meet."},
+        {"word": "precision", "syllables": "pre-ci-sion", "definition": "the quality of being very exact and accurate", "sentence": "Each concrete segment was placed with millimetre precision."},
+        {"word": "claustrophobic", "syllables": "claus-tro-pho-bic", "definition": "feeling very uncomfortable or afraid in small, closed-in spaces", "sentence": "The narrow service tunnel made some visitors feel claustrophobic."},
+        {"word": "labyrinth", "syllables": "lab-y-rinth", "definition": "a complicated network of paths or passages where it is easy to get lost", "sentence": "Under the old city lies a labyrinth of forgotten tunnels and cellars."},
+        {"word": "saturated", "syllables": "sat-u-rat-ed", "definition": "completely soaked, holding as much water as possible", "sentence": "The diggers slowed down when they reached soil saturated with groundwater."},
+        {"word": "reinforced", "syllables": "re-in-forced", "definition": "made stronger by adding extra support or material", "sentence": "Engineers reinforced the tunnel walls with steel bars and sprayed concrete."}
+      ]
     }
   ]
 }
