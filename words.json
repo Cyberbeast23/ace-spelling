@@ -945,6 +945,21 @@
         {"word": "saturated", "syllables": "sat-u-rat-ed", "definition": "completely soaked, holding as much water as possible", "sentence": "The diggers slowed down when they reached soil saturated with groundwater."},
         {"word": "reinforced", "syllables": "re-in-forced", "definition": "made stronger by adding extra support or material", "sentence": "Engineers reinforced the tunnel walls with steel bars and sprayed concrete."}
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "words": [
+        {"word": "diabetes", "syllables": "di-a-be-tes", "definition": "a disease in which the body cannot properly control the amount of sugar in the blood", "sentence": "Before 1922, a child with type 1 diabetes had only months to live."},
+        {"word": "hormone", "syllables": "hor-mone", "definition": "a chemical messenger made by a gland that travels in the blood and tells parts of the body what to do", "sentence": "Insulin is a hormone that helps your cells take in sugar from the blood."},
+        {"word": "physiology", "syllables": "phys-i-ol-o-gy", "definition": "the science of how living bodies and their parts work", "sentence": "Charles Best had just finished a degree in physiology when he joined Banting's lab."},
+        {"word": "endocrine", "syllables": "en-do-crine", "definition": "having to do with the glands that release hormones directly into the blood", "sentence": "The pancreas is part of both the digestive system and the endocrine system."},
+        {"word": "purification", "syllables": "pu-ri-fi-ca-tion", "definition": "the process of removing unwanted or harmful substances to make something pure", "sentence": "James Collip's purification of the extract made insulin safe for patients."},
+        {"word": "syringe", "syllables": "sy-ringe", "definition": "a tube with a plunger and a thin needle, used to inject or draw out liquid", "sentence": "The nurse drew exactly six units of insulin into the syringe."},
+        {"word": "carbohydrate", "syllables": "car-bo-hy-drate", "definition": "a nutrient in foods like bread, fruit and rice that the body breaks down into sugar for energy", "sentence": "Sam counts every carbohydrate in his lunch before he takes his insulin."},
+        {"word": "laureate", "syllables": "lau-re-ate", "definition": "a person who has been given a very important award or honour, such as a Nobel Prize", "sentence": "Frederick Banting became Canada's first Nobel laureate in medicine."},
+        {"word": "collaborator", "syllables": "col-lab-o-ra-tor", "definition": "a person who works together with others on a shared project", "sentence": "Banting insisted that his collaborator, Charles Best, deserved a share of the credit."},
+        {"word": "diagnosis", "syllables": "di-ag-no-sis", "definition": "the identification of an illness or problem by examining its signs and symptoms", "sentence": "After the diagnosis, Sam's family learned how to check his blood sugar every day."}
+      ]
     }
   ]
 }
