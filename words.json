@@ -960,6 +960,21 @@
         {"word": "collaborator", "syllables": "col-lab-o-ra-tor", "definition": "a person who works together with others on a shared project", "sentence": "Banting insisted that his collaborator, Charles Best, deserved a share of the credit."},
         {"word": "diagnosis", "syllables": "di-ag-no-sis", "definition": "the identification of an illness or problem by examining its signs and symptoms", "sentence": "After the diagnosis, Sam's family learned how to check his blood sugar every day."}
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "words": [
+        {"word": "cephalopod", "syllables": "ceph-a-lo-pod", "definition": "a sea animal, such as an octopus, squid or cuttlefish, whose arms or tentacles are attached directly to its head", "sentence": "The giant Pacific octopus is the largest cephalopod living off the coast of British Columbia."},
+        {"word": "tentacle", "syllables": "ten-ta-cle", "definition": "a long, bendable body part that some animals use to feel, grab or move", "sentence": "A squid has two long tentacles, but an octopus has only eight arms."},
+        {"word": "propulsion", "syllables": "pro-pul-sion", "definition": "the force that pushes something forward", "sentence": "An octopus escapes by jet propulsion, squirting water out of its siphon."},
+        {"word": "siphon", "syllables": "si-phon", "definition": "a tube that carries liquid; in an octopus, a tube it squirts water through to breathe and move", "sentence": "The octopus aimed its siphon and squirted water at the surprised diver."},
+        {"word": "pigment", "syllables": "pig-ment", "definition": "a natural substance that gives colour to skin, plants or paint", "sentence": "Tiny sacs of pigment in its skin let the octopus change colour in less than a second."},
+        {"word": "mimicry", "syllables": "mim-ic-ry", "definition": "copying the look, sound or behaviour of something else, often to fool others", "sentence": "Some octopuses use mimicry to look like a rock, a sea snake or a venomous fish."},
+        {"word": "translucent", "syllables": "trans-lu-cent", "definition": "letting some light through, but not clear enough to see through easily", "sentence": "The newly hatched octopuses were so small and translucent that they looked like tiny drops of glass."},
+        {"word": "dexterity", "syllables": "dex-ter-i-ty", "definition": "skill and quickness in using the hands (or arms) to do things", "sentence": "With amazing dexterity, the octopus unscrewed the jar lid to reach the crab inside."},
+        {"word": "regenerate", "syllables": "re-gen-er-ate", "definition": "to grow back a body part that was lost or damaged", "sentence": "If an octopus loses the tip of an arm, it can regenerate a new one."},
+        {"word": "solitary", "syllables": "sol-i-tar-y", "definition": "living or spending time alone", "sentence": "The giant Pacific octopus is a solitary animal that usually lives alone in its den."}
+      ]
     }
   ]
 }
