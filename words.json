@@ -990,6 +990,21 @@
         {"word": "exonerate", "syllables": "ex-on-er-ate", "definition": "to prove officially that someone did not do something wrong they were blamed for", "sentence": "The embryo found inside the egg helped exonerate Oviraptor of stealing eggs."},
         {"word": "reputation", "syllables": "rep-u-ta-tion", "definition": "what most people believe or say about someone or something", "sentence": "For seventy years, Oviraptor had a reputation as an egg thief."}
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "words": [
+        {"word": "pyrotechnics", "syllables": "py-ro-tech-nics", "definition": "the art and science of making and setting off fireworks", "sentence": "The crew studied pyrotechnics for years before they were allowed to run a big New Year's Eve show."},
+        {"word": "oxidizer", "syllables": "ox-i-diz-er", "definition": "a chemical that gives off oxygen so that a fuel can burn quickly", "sentence": "Potassium nitrate is the oxidizer in black powder, so the powder does not have to wait for oxygen from the air."},
+        {"word": "incandescent", "syllables": "in-can-des-cent", "definition": "glowing with light because it is very hot", "sentence": "Bits of incandescent charcoal gave old fireworks their golden sparks."},
+        {"word": "spectrum", "syllables": "spec-trum", "definition": "the band of colours you see when light is spread out, like a rainbow", "sentence": "Astronomers study the spectrum of a star's light to find out what the star is made of."},
+        {"word": "sulphur", "syllables": "sul-phur", "definition": "a yellow chemical element that burns easily and is one of the three ingredients in black powder", "sentence": "Sulphur helps black powder catch fire at a lower temperature."},
+        {"word": "strontium", "syllables": "stron-ti-um", "definition": "a silvery metal element whose compounds burn with a bright red flame", "sentence": "The chemist added a strontium compound to the stars to make the burst glow crimson."},
+        {"word": "emission", "syllables": "e-mis-sion", "definition": "something that is sent out or given off, such as light, heat, gas or smoke", "sentence": "The emission of light happens when electrons fall back to a lower energy level."},
+        {"word": "propellant", "syllables": "pro-pel-lant", "definition": "a substance that pushes something forward or upward, such as the fuel that launches a rocket", "sentence": "The lift charge acts as a propellant, blasting the shell out of the mortar."},
+        {"word": "volatile", "syllables": "vol-a-tile", "definition": "likely to change suddenly or explode; also, turning into a gas easily", "sentence": "Fireworks makers store volatile chemicals far away from any flame or spark."},
+        {"word": "spectacle", "syllables": "spec-ta-cle", "definition": "an amazing or impressive public show or sight", "sentence": "The fireworks over the harbour were a spectacle that thousands of people came to watch."}
+      ]
     }
   ]
 }
