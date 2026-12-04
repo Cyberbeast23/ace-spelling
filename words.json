@@ -1005,6 +1005,21 @@
         {"word": "volatile", "syllables": "vol-a-tile", "definition": "likely to change suddenly or explode; also, turning into a gas easily", "sentence": "Fireworks makers store volatile chemicals far away from any flame or spark."},
         {"word": "spectacle", "syllables": "spec-ta-cle", "definition": "an amazing or impressive public show or sight", "sentence": "The fireworks over the harbour were a spectacle that thousands of people came to watch."}
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "words": [
+        {"word": "isthmus", "syllables": "isth-mus", "definition": "a narrow strip of land with water on both sides that joins two larger areas of land", "sentence": "The Panama Canal cuts across the Isthmus of Panama, which joins North and South America."},
+        {"word": "navigable", "syllables": "nav-i-ga-ble", "definition": "deep and wide enough for ships or boats to travel through safely", "sentence": "Engineers had to make the Chagres River valley navigable for huge ocean ships."},
+        {"word": "topography", "syllables": "to-pog-ra-phy", "definition": "the shape of the land in an area, including its mountains, valleys and rivers", "sentence": "Panama's steep, rainy topography made a flat sea-level canal impossible."},
+        {"word": "quarantine", "syllables": "quar-an-tine", "definition": "keeping sick people or animals apart from others so a disease does not spread", "sentence": "Ships arriving with sick sailors were held in quarantine before anyone could come ashore."},
+        {"word": "malaria", "syllables": "ma-lar-i-a", "definition": "a serious disease that causes high fevers and chills, spread by the bite of certain mosquitoes", "sentence": "Draining puddles helped protect the canal workers from malaria."},
+        {"word": "mosquito", "syllables": "mos-qui-to", "definition": "a small flying insect whose females bite and drink blood, sometimes spreading disease", "sentence": "Dr. Gorgas proved that the tiny mosquito was a bigger enemy than the mountains."},
+        {"word": "monumental", "syllables": "mon-u-men-tal", "definition": "enormous in size, importance or difficulty", "sentence": "Digging the Culebra Cut was a monumental task that took years of blasting and shovelling."},
+        {"word": "commerce", "syllables": "com-merce", "definition": "the buying, selling and shipping of goods, especially between countries", "sentence": "The canal made world commerce faster by giving cargo ships a shortcut between oceans."},
+        {"word": "ambitious", "syllables": "am-bi-tious", "definition": "wanting to do something very big and difficult; needing a lot of effort to achieve", "sentence": "Cutting a canal through a mountain ridge was one of the most ambitious plans in history."},
+        {"word": "elevation", "syllables": "el-e-va-tion", "definition": "the height of a place above sea level", "sentence": "Gatun Lake sits at an elevation of about 26 metres above the sea."}
+      ]
     }
   ]
 }
