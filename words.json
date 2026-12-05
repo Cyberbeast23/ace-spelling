@@ -1020,6 +1020,21 @@
         {"word": "ambitious", "syllables": "am-bi-tious", "definition": "wanting to do something very big and difficult; needing a lot of effort to achieve", "sentence": "Cutting a canal through a mountain ridge was one of the most ambitious plans in history."},
         {"word": "elevation", "syllables": "el-e-va-tion", "definition": "the height of a place above sea level", "sentence": "Gatun Lake sits at an elevation of about 26 metres above the sea."}
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "words": [
+        {"word": "pantry", "syllables": "pan-try", "definition": "a small room or cupboard where food is stored; also a place where food is given out to people who need it", "sentence": "Our school set up a food pantry with shelves of cereal, pasta and soup."},
+        {"word": "donation", "syllables": "do-na-tion", "definition": "something, such as money or food, that is given freely to help a person or a group", "sentence": "Ace's donation of three cans of beans went straight to the food bank shelves."},
+        {"word": "volunteer", "syllables": "vol-un-teer", "definition": "a person who chooses to do work to help others without being paid", "sentence": "Every volunteer at the warehouse sorted about 45 kilograms of food an hour."},
+        {"word": "surplus", "syllables": "sur-plus", "definition": "an amount that is extra, more than what is needed or can be used", "sentence": "The bakery gave its surplus bread to the community kitchen instead of throwing it away."},
+        {"word": "perishable", "syllables": "per-ish-a-ble", "definition": "likely to spoil or go bad quickly, such as milk, meat, fruit and vegetables", "sentence": "Perishable food must travel in a refrigerated truck so it stays fresh."},
+        {"word": "nutritious", "syllables": "nu-tri-tious", "definition": "full of the things your body needs to grow and stay healthy", "sentence": "Oddly shaped carrots are just as nutritious as perfect ones."},
+        {"word": "compassion", "syllables": "com-pas-sion", "definition": "a feeling of caring about other people's troubles and wanting to help", "sentence": "The volunteers greeted every family with compassion and a friendly smile."},
+        {"word": "distribution", "syllables": "dis-tri-bu-tion", "definition": "the act of sharing out or delivering things to many people or places", "sentence": "Hamper distribution starts at the community centre at nine o'clock on Saturday."},
+        {"word": "sustenance", "syllables": "sus-te-nance", "definition": "food and drink that keep a person alive and strong", "sentence": "A hamper gives a family sustenance for a few days, but it does not fix the reasons they are hungry."},
+        {"word": "philanthropy", "syllables": "phi-lan-thro-py", "definition": "giving money, time or help to make life better for other people", "sentence": "You do not have to be rich to practise philanthropy; even a small gift can help."}
+      ]
     }
   ]
 }
