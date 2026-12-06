@@ -1035,6 +1035,21 @@
         {"word": "sustenance", "syllables": "sus-te-nance", "definition": "food and drink that keep a person alive and strong", "sentence": "A hamper gives a family sustenance for a few days, but it does not fix the reasons they are hungry."},
         {"word": "philanthropy", "syllables": "phi-lan-thro-py", "definition": "giving money, time or help to make life better for other people", "sentence": "You do not have to be rich to practise philanthropy; even a small gift can help."}
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "words": [
+        {"word": "calendar", "syllables": "cal-en-dar", "definition": "a system for dividing time into days, months and years; also a chart showing the days of each month", "sentence": "The Maya kept a 365-day calendar and a sacred 260-day calendar at the same time."},
+        {"word": "limestone", "syllables": "lime-stone", "definition": "a hard, pale rock made mostly from the shells and skeletons of ancient sea creatures, often used for building", "sentence": "Workers cut blocks of limestone to build the giant pyramid at Tikal."},
+        {"word": "drought", "syllables": "drought", "definition": "a long period with much less rain than normal, causing a shortage of water", "sentence": "Scientists think a long drought made it hard for Maya farmers to grow enough corn."},
+        {"word": "solstice", "syllables": "sol-stice", "definition": "one of the two days each year when the sun is at its highest or lowest point at noon, giving the longest or shortest day", "sentence": "On the winter solstice, Ace noticed that the sun set before he finished his homework."},
+        {"word": "equinox", "syllables": "e-qui-nox", "definition": "one of the two days each year, in March and September, when day and night are about the same length", "sentence": "On the spring equinox, a shadow shaped like a snake seems to slide down the pyramid at Chichén Itzá."},
+        {"word": "hieroglyphic", "syllables": "hi-er-o-glyph-ic", "definition": "written with pictures and symbols that stand for words or sounds, like ancient Maya or Egyptian writing", "sentence": "The hieroglyphic carvings on the stone told the story of a Maya queen."},
+        {"word": "mathematician", "syllables": "math-e-ma-ti-cian", "definition": "a person who is an expert in mathematics or studies it as a job", "sentence": "Maya mathematicians used a shell symbol to stand for zero more than 1 500 years ago."},
+        {"word": "cyclical", "syllables": "cyc-li-cal", "definition": "happening again and again in the same order, like a cycle", "sentence": "The Maya saw time as cyclical, with the same days and seasons coming around again."},
+        {"word": "chronology", "syllables": "chro-nol-o-gy", "definition": "the order in which events happened, or a list of events arranged by date", "sentence": "Ace made a chronology of Maya history, from the first villages to the great cities."},
+        {"word": "sophisticated", "syllables": "so-phis-ti-cat-ed", "definition": "complex and highly developed; showing a lot of knowledge or skill", "sentence": "The Maya built a sophisticated system of roads, reservoirs and farms in the rainforest."}
+      ]
     }
   ]
 }
