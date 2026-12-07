@@ -1050,6 +1050,21 @@
         {"word": "chronology", "syllables": "chro-nol-o-gy", "definition": "the order in which events happened, or a list of events arranged by date", "sentence": "Ace made a chronology of Maya history, from the first villages to the great cities."},
         {"word": "sophisticated", "syllables": "so-phis-ti-cat-ed", "definition": "complex and highly developed; showing a lot of knowledge or skill", "sentence": "The Maya built a sophisticated system of roads, reservoirs and farms in the rainforest."}
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "words": [
+        {"word": "adjustable", "syllables": "ad-just-a-ble", "definition": "able to be changed in size, position or setting to fit", "sentence": "The prosthetist tightened the adjustable strap until the socket fit snugly."},
+        {"word": "marathon", "syllables": "mar-a-thon", "definition": "a running race of about 42 km, or any very long, hard effort", "sentence": "Terry Fox ran close to a marathon almost every day on his Marathon of Hope."},
+        {"word": "titanium", "syllables": "ti-ta-ni-um", "definition": "a strong, light, silver-grey metal that does not rust", "sentence": "Bone can grow tightly onto titanium, so surgeons use it for implants."},
+        {"word": "mobility", "syllables": "mo-bil-i-ty", "definition": "the ability to move around freely and easily", "sentence": "A well-fitted wheelchair gives a person more mobility at school and at home."},
+        {"word": "prototype", "syllables": "pro-to-type", "definition": "the first model of an invention, built to test the idea", "sentence": "The first prototype of the 3D-printed hand snapped, so the volunteers made the fingers thicker."},
+        {"word": "compromise", "syllables": "com-pro-mise", "definition": "a choice where you give up part of what you want to get something else, or an agreement where each side gives a little", "sentence": "Choosing between a light hand and a strong hand is a compromise."},
+        {"word": "prosthetic", "syllables": "pros-thet-ic", "definition": "describing an artificial body part, such as a leg, arm or hand", "sentence": "Nia laced up her shoe over her prosthetic foot before the race."},
+        {"word": "physiotherapy", "syllables": "phys-i-o-ther-a-py", "definition": "treatment that uses exercise, stretching and movement to help the body heal and get stronger", "sentence": "After her knee surgery, Grandma did physiotherapy twice a week to learn to walk smoothly again."},
+        {"word": "rehabilitation", "syllables": "re-ha-bil-i-ta-tion", "definition": "the process of helping someone recover their strength and skills after an injury or illness", "sentence": "Learning to walk on a new leg can take months of rehabilitation."},
+        {"word": "microprocessor", "syllables": "mi-cro-pro-ces-sor", "definition": "a tiny computer chip that controls a machine or device", "sentence": "The microprocessor in the knee adjusts its stiffness dozens of times every second."}
+      ]
     }
   ]
 }
