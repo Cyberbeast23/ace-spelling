@@ -1065,6 +1065,21 @@
         {"word": "rehabilitation", "syllables": "re-ha-bil-i-ta-tion", "definition": "the process of helping someone recover their strength and skills after an injury or illness", "sentence": "Learning to walk on a new leg can take months of rehabilitation."},
         {"word": "microprocessor", "syllables": "mi-cro-pro-ces-sor", "definition": "a tiny computer chip that controls a machine or device", "sentence": "The microprocessor in the knee adjusts its stiffness dozens of times every second."}
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "words": [
+        {"word": "hexagonal", "syllables": "hex-ag-o-nal", "definition": "having six sides and six angles", "sentence": "Every snow crystal starts out as a tiny hexagonal plate or column."},
+        {"word": "sublimation", "syllables": "sub-li-ma-tion", "definition": "the change of a solid straight into a gas without melting into a liquid first", "sentence": "On a sunny, dry day, snow can shrink by sublimation without ever turning into puddles."},
+        {"word": "kaleidoscope", "syllables": "ka-lei-do-scope", "definition": "a tube of mirrors and coloured glass that makes changing, symmetrical patterns; also a constantly changing mix of things", "sentence": "Under the magnifying glass, the falling flakes looked like a kaleidoscope of tiny stars."},
+        {"word": "accumulation", "syllables": "ac-cu-mu-la-tion", "definition": "a gradual build-up of something over time", "sentence": "The forecast called for an accumulation of 25 cm of snow overnight."},
+        {"word": "molecular", "syllables": "mo-lec-u-lar", "definition": "having to do with molecules, the tiny particles that make up a substance", "sentence": "A snowflake's six-sided shape comes from the molecular pattern of frozen water."},
+        {"word": "deposition", "syllables": "dep-o-si-tion", "definition": "the change of a gas directly into a solid, without becoming a liquid first", "sentence": "Frost forms on a cold window by deposition, as water vapour turns straight into ice."},
+        {"word": "dendrite", "syllables": "den-drite", "definition": "a crystal with branching, tree-like arms, such as a star-shaped snowflake", "sentence": "The biggest, most beautiful snowflakes are dendrites that grow near −15 °C."},
+        {"word": "crystallization", "syllables": "crys-tal-li-za-tion", "definition": "the process of forming crystals", "sentence": "Crystallization begins when a supercooled cloud droplet freezes onto a speck of dust."},
+        {"word": "blizzard", "syllables": "bliz-zard", "definition": "a severe snowstorm with strong winds and blowing snow that make it hard to see", "sentence": "In 1931, Wilson Bentley walked about 10 km home through a blizzard."},
+        {"word": "nucleus", "syllables": "nu-cle-us", "definition": "the central part or core around which something forms or grows", "sentence": "A tiny grain of pollen can be the nucleus of a snowflake."}
+      ]
     }
   ]
 }
