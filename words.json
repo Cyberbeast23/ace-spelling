@@ -1080,6 +1080,21 @@
         {"word": "blizzard", "syllables": "bliz-zard", "definition": "a severe snowstorm with strong winds and blowing snow that make it hard to see", "sentence": "In 1931, Wilson Bentley walked about 10 km home through a blizzard."},
         {"word": "nucleus", "syllables": "nu-cle-us", "definition": "the central part or core around which something forms or grows", "sentence": "A tiny grain of pollen can be the nucleus of a snowflake."}
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "words": [
+        {"word": "schooner", "syllables": "schoo-ner", "definition": "a sailing ship with two or more masts, with its sails set along the length of the ship", "sentence": "Bluenose was a fishing schooner from Lunenburg, Nova Scotia."},
+        {"word": "nautical", "syllables": "nau-ti-cal", "definition": "having to do with ships, sailors or navigation at sea", "sentence": "A knot is a nautical unit of speed equal to 1.852 km/h."},
+        {"word": "maritime", "syllables": "mar-i-time", "definition": "connected with the sea, ships or sailing; living or found near the sea", "sentence": "Nova Scotia is one of Canada's Maritime provinces, with a long history of fishing and shipbuilding."},
+        {"word": "shipwright", "syllables": "ship-wright", "definition": "a skilled worker who builds and repairs wooden ships", "sentence": "The shipwrights in Lunenburg shaped every plank of the schooner by hand."},
+        {"word": "ballast", "syllables": "bal-last", "definition": "heavy material placed low in a ship to keep it steady and stop it from tipping over", "sentence": "The crew loaded rocks as ballast so the ship would stay upright in strong winds."},
+        {"word": "regatta", "syllables": "re-gat-ta", "definition": "a series of boat races, often held as a public event", "sentence": "Ace's family watched the sailboats race at the summer regatta in the harbour."},
+        {"word": "windward", "syllables": "wind-ward", "definition": "facing or moving toward the direction the wind is coming from", "sentence": "The schooner zigzagged to windward to reach the buoy against the breeze."},
+        {"word": "navigator", "syllables": "nav-i-ga-tor", "definition": "a person who plans and directs the route of a ship or aircraft", "sentence": "The navigator used a compass and charts to guide the schooner through thick fog."},
+        {"word": "competitor", "syllables": "com-pet-i-tor", "definition": "a person, team or thing that is trying to win against others in a contest", "sentence": "The Gertrude L. Thebaud was Bluenose's toughest competitor in the 1930s."},
+        {"word": "victorious", "syllables": "vic-to-ri-ous", "definition": "having won a victory; successful in a contest or battle", "sentence": "The victorious crew sailed back into Lunenburg to cheering crowds."}
+      ]
     }
   ]
 }
