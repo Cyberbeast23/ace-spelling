@@ -1095,6 +1095,21 @@
         {"word": "competitor", "syllables": "com-pet-i-tor", "definition": "a person, team or thing that is trying to win against others in a contest", "sentence": "The Gertrude L. Thebaud was Bluenose's toughest competitor in the 1930s."},
         {"word": "victorious", "syllables": "vic-to-ri-ous", "definition": "having won a victory; successful in a contest or battle", "sentence": "The victorious crew sailed back into Lunenburg to cheering crowds."}
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "words": [
+        {"word": "acceleration", "syllables": "ac-cel-er-a-tion", "definition": "the rate at which something speeds up", "sentence": "The launch coaster's acceleration pressed every rider back into the seat."},
+        {"word": "deceleration", "syllables": "de-cel-er-a-tion", "definition": "the rate at which something slows down", "sentence": "Magnetic brakes cause a smooth deceleration at the end of the ride."},
+        {"word": "centripetal", "syllables": "cen-trip-e-tal", "definition": "pulling or pushing toward the centre of a curved path", "sentence": "A centripetal force keeps the train following the curve of the loop."},
+        {"word": "kinetic", "syllables": "ki-net-ic", "definition": "having to do with motion; kinetic energy is the energy of a moving object", "sentence": "As the train plunged down the hill, its kinetic energy grew."},
+        {"word": "inversion", "syllables": "in-ver-sion", "definition": "a part of a ride that turns riders upside down, such as a loop", "sentence": "Thunder Gorge has one inversion, a teardrop-shaped loop."},
+        {"word": "exhilarating", "syllables": "ex-hil-a-rat-ing", "definition": "making you feel very excited and full of energy", "sentence": "Ace said the first drop was the most exhilarating part of the day."},
+        {"word": "adrenaline", "syllables": "a-dren-a-line", "definition": "a chemical the body releases when you are scared or excited, making your heart beat faster", "sentence": "A rush of adrenaline made Jun laugh and scream at the same time."},
+        {"word": "harness", "syllables": "har-ness", "definition": "a set of straps or a padded bar that holds a person safely in place", "sentence": "The attendant checked that each shoulder harness was locked."},
+        {"word": "simulation", "syllables": "sim-u-la-tion", "definition": "a computer model that copies how something real would behave", "sentence": "Engineers ran a simulation to test the coaster before building it."},
+        {"word": "parabola", "syllables": "pa-rab-o-la", "definition": "a smooth, U-shaped curve, like the path of a ball thrown into the air", "sentence": "The airtime hill was shaped like an upside-down parabola."}
+      ]
     }
   ]
 }
