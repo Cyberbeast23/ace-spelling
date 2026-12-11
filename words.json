@@ -1110,6 +1110,21 @@
         {"word": "simulation", "syllables": "sim-u-la-tion", "definition": "a computer model that copies how something real would behave", "sentence": "Engineers ran a simulation to test the coaster before building it."},
         {"word": "parabola", "syllables": "pa-rab-o-la", "definition": "a smooth, U-shaped curve, like the path of a ball thrown into the air", "sentence": "The airtime hill was shaped like an upside-down parabola."}
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "words": [
+        {"word": "armoured", "syllables": "ar-moured", "definition": "covered with a hard protective layer, like a shell, plates or metal", "sentence": "Rui drew an armoured dinosaur with rows of bony plates along its back."},
+        {"word": "osteoderm", "syllables": "os-te-o-derm", "definition": "a piece of bone that grows inside the skin and acts like armour", "sentence": "Each osteoderm on the ankylosaur's back was as hard as stone."},
+        {"word": "thagomizer", "syllables": "thag-o-miz-er", "definition": "the cluster of sharp spikes on the end of a stegosaur's tail", "sentence": "Misha learned that the four spikes at the end of a Stegosaurus tail are called a thagomizer."},
+        {"word": "keratin", "syllables": "ker-a-tin", "definition": "a tough protein that forms hair, nails, feathers, horns and the outer covering of claws", "sentence": "The horns of a Triceratops had a bony core covered by a sheath of keratin."},
+        {"word": "defence", "syllables": "de-fence", "definition": "protection against attack or danger", "sentence": "An ankylosaur's best defence was the heavy tail club it swung at attackers."},
+        {"word": "formidable", "syllables": "for-mi-da-ble", "definition": "inspiring fear or respect because of great size, strength or power", "sentence": "With its horns, spikes and bony plates, an armoured dinosaur was a formidable opponent."},
+        {"word": "frill", "syllables": "frill", "definition": "the bony shield that sticks out behind the head of a horned dinosaur", "sentence": "Rui noticed that the Triceratops skull in the museum had a huge frill behind its horns."},
+        {"word": "vertebrae", "syllables": "ver-te-brae", "definition": "the small bones that are joined together to form the backbone", "sentence": "Misha counted the vertebrae in the dinosaur's long tail."},
+        {"word": "intimidating", "syllables": "in-tim-i-dat-ing", "definition": "making others feel nervous, scared or less confident", "sentence": "A Stegosaurus could look intimidating by turning sideways and showing off its tall plates."},
+        {"word": "adversary", "syllables": "ad-ver-sar-y", "definition": "an enemy or opponent", "sentence": "When a predator came near, the ankylosaur turned to face its adversary."}
+      ]
     }
   ]
 }
