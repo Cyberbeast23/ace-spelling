@@ -1125,6 +1125,21 @@
         {"word": "intimidating", "syllables": "in-tim-i-dat-ing", "definition": "making others feel nervous, scared or less confident", "sentence": "A Stegosaurus could look intimidating by turning sideways and showing off its tall plates."},
         {"word": "adversary", "syllables": "ad-ver-sar-y", "definition": "an enemy or opponent", "sentence": "When a predator came near, the ankylosaur turned to face its adversary."}
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "words": [
+        {"word": "nephron", "syllables": "neph-ron", "definition": "one of the tiny filtering units inside a kidney that clean the blood and make urine", "sentence": "Each kidney contains about a million nephrons, and every nephron works like a tiny filter."},
+        {"word": "dialysis", "syllables": "di-al-y-sis", "definition": "a medical treatment in which a machine cleans the blood when the kidneys can no longer do it", "sentence": "Misha's grandfather goes to the hospital for dialysis three times a week."},
+        {"word": "ureter", "syllables": "u-re-ter", "definition": "one of the two thin tubes that carry urine from the kidneys to the bladder", "sentence": "Rui traced the path of urine on the diagram, from each kidney down a ureter to the bladder."},
+        {"word": "glomerulus", "syllables": "glo-mer-u-lus", "definition": "a tiny knot of blood vessels at the start of a nephron, where fluid is first filtered out of the blood", "sentence": "Blood pressure pushes water and wastes out through the thin walls of the glomerulus."},
+        {"word": "reabsorption", "syllables": "re-ab-sorp-tion", "definition": "the process of taking something back in, such as the kidneys returning water and salts to the blood", "sentence": "Thanks to reabsorption, about 99 percent of the fluid the kidneys filter goes back into the blood."},
+        {"word": "electrolyte", "syllables": "e-lec-tro-lyte", "definition": "a mineral, such as sodium or potassium, that carries an electric charge in body fluids and helps nerves and muscles work", "sentence": "After the long soccer game, Rui drank water and ate a banana to replace lost electrolytes."},
+        {"word": "compatible", "syllables": "com-pat-i-ble", "definition": "able to work or exist together without problems", "sentence": "Doctors test the blood of a donor and a patient to see if a kidney will be compatible."},
+        {"word": "recipient", "syllables": "re-cip-i-ent", "definition": "a person who receives something, such as a gift or a donated organ", "sentence": "The transplant recipient thanked the donor's family for the gift of a new kidney."},
+        {"word": "excrete", "syllables": "ex-crete", "definition": "to get rid of waste from the body", "sentence": "The kidneys excrete urea, a waste made when the body breaks down protein."},
+        {"word": "transplant", "syllables": "trans-plant", "definition": "an operation that moves an organ from one person into another; or to move something to a new place", "sentence": "Misha read about the world's first successful kidney transplant, performed in 1954 between identical twins."}
+      ]
     }
   ]
 }
