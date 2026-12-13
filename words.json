@@ -1140,6 +1140,21 @@
         {"word": "excrete", "syllables": "ex-crete", "definition": "to get rid of waste from the body", "sentence": "The kidneys excrete urea, a waste made when the body breaks down protein."},
         {"word": "transplant", "syllables": "trans-plant", "definition": "an operation that moves an organ from one person into another; or to move something to a new place", "sentence": "Misha read about the world's first successful kidney transplant, performed in 1954 between identical twins."}
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "words": [
+        {"word": "insectivorous", "syllables": "in-sec-tiv-or-ous", "definition": "feeding mainly on insects", "sentence": "Rui was amazed that an insectivorous plant like the sundew can catch gnats with sticky drops."},
+        {"word": "botanist", "syllables": "bot-a-nist", "definition": "a scientist who studies plants", "sentence": "Misha wants to become a botanist and explore bogs to find rare carnivorous plants."},
+        {"word": "mucilage", "syllables": "mu-ci-lage", "definition": "a thick, sticky, glue-like substance made by some plants", "sentence": "The sundew's tentacles glistened with drops of mucilage that trapped a tiny fly."},
+        {"word": "nitrogen", "syllables": "ni-tro-gen", "definition": "a gas that makes up most of the air; plants need it as a nutrient to grow", "sentence": "Carnivorous plants catch insects because the soil in their bogs has very little nitrogen."},
+        {"word": "deceptive", "syllables": "de-cep-tive", "definition": "tricking someone into believing something that is not true", "sentence": "The pitcher plant's sweet nectar is deceptive, because it leads insects to a slippery trap."},
+        {"word": "secretion", "syllables": "se-cre-tion", "definition": "a liquid that a plant or animal produces and releases", "sentence": "Rui read that the digestive secretion at the bottom of a pitcher dissolves an insect's soft body."},
+        {"word": "dormancy", "syllables": "dor-man-cy", "definition": "a resting period when a living thing slows down and stops growing for a while", "sentence": "Misha's Venus flytrap needs a cool winter dormancy before it grows new traps in the spring."},
+        {"word": "ensnare", "syllables": "en-snare", "definition": "to catch in a trap or snare", "sentence": "A Venus flytrap can ensnare a spider in about a tenth of a second."},
+        {"word": "symbiosis", "syllables": "sym-bi-o-sis", "definition": "a close relationship between two different living things that live together, often helping each other", "sentence": "Rui explained the symbiosis between tree shrews and a pitcher plant that collects their droppings for nitrogen."},
+        {"word": "unsuspecting", "syllables": "un-sus-pect-ing", "definition": "not aware of a danger or trick", "sentence": "The unsuspecting ant crawled onto the shiny rim and slid straight into the pitcher."}
+      ]
     }
   ]
 }
