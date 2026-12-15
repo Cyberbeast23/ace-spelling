@@ -1170,6 +1170,21 @@
         {"word": "clandestine", "syllables": "clan-des-tine", "definition": "done in secret, often because it is risky or forbidden", "sentence": "Helpers used railway code words to keep their clandestine network hidden."},
         {"word": "resilience", "syllables": "re-sil-ience", "definition": "the ability to recover and keep going after hardship", "sentence": "The settlers at Buxton showed great resilience as they built farms and a school through harsh winters."}
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "words": [
+        {"word": "interplanetary", "syllables": "in-ter-plan-e-tar-y", "definition": "travelling between or happening between planets", "sentence": "Rui dreams of joining the first interplanetary crew to travel from Earth to Mars."},
+        {"word": "extraterrestrial", "syllables": "ex-tra-ter-res-tri-al", "definition": "coming from or existing outside planet Earth", "sentence": "Misha wondered whether an extraterrestrial microbe could survive in Martian ice."},
+        {"word": "habitable", "syllables": "hab-i-ta-ble", "definition": "safe and suitable for people or other living things to live in", "sentence": "Scientists are searching for places on Mars that may once have been habitable."},
+        {"word": "regolith", "syllables": "reg-o-lith", "definition": "the loose layer of dust, soil and broken rock covering solid rock on a planet or moon", "sentence": "Rui's model rover scooped up a sample of red regolith."},
+        {"word": "terraform", "syllables": "ter-ra-form", "definition": "to change a planet so that it becomes more like Earth and able to support life", "sentence": "Misha argued that it may be impossible to terraform Mars with today's technology."},
+        {"word": "hypothetical", "syllables": "hy-po-thet-i-cal", "definition": "based on an idea or possibility that has not been proved or has not happened", "sentence": "Rui planned a hypothetical Mars base with a greenhouse and an oxygen machine."},
+        {"word": "microbial", "syllables": "mi-cro-bi-al", "definition": "having to do with microbes, living things too small to see without a microscope", "sentence": "The rover tested the rocks for signs of ancient microbial life."},
+        {"word": "astrobiologist", "syllables": "as-tro-bi-ol-o-gist", "definition": "a scientist who studies whether life exists beyond Earth and how it might begin", "sentence": "Misha wants to become an astrobiologist and study samples from Jezero Crater."},
+        {"word": "ultraviolet", "syllables": "ul-tra-vi-o-let", "definition": "a kind of invisible light from the Sun that can damage skin and living cells", "sentence": "Without a thick atmosphere, the surface of Mars is blasted by ultraviolet light."},
+        {"word": "feasible", "syllables": "fea-si-ble", "definition": "possible to do or carry out; workable", "sentence": "Rui and Misha debated whether a city on Mars is feasible in this century."}
+      ]
     }
   ]
 }
