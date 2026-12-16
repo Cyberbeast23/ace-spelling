@@ -1185,6 +1185,21 @@
         {"word": "ultraviolet", "syllables": "ul-tra-vi-o-let", "definition": "a kind of invisible light from the Sun that can damage skin and living cells", "sentence": "Without a thick atmosphere, the surface of Mars is blasted by ultraviolet light."},
         {"word": "feasible", "syllables": "fea-si-ble", "definition": "possible to do or carry out; workable", "sentence": "Rui and Misha debated whether a city on Mars is feasible in this century."}
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "words": [
+        {"word": "transmitter", "syllables": "trans-mit-ter", "definition": "the part of a telephone or radio that sends out sounds or signals", "sentence": "Rui spoke slowly into the transmitter so his voice would travel clearly along the wire."},
+        {"word": "electromagnetic", "syllables": "e-lec-tro-mag-net-ic", "definition": "having to do with the magnetism that is made by an electric current", "sentence": "Misha learned that an electromagnetic coil in a telephone receiver turns electric signals back into sound."},
+        {"word": "telecommunication", "syllables": "tel-e-com-mu-ni-ca-tion", "definition": "sending messages over long distances by telephone, radio, television or the Internet", "sentence": "Rui wants a career in telecommunication, building networks that connect faraway towns."},
+        {"word": "switchboard", "syllables": "switch-board", "definition": "a panel where operators once connected telephone calls by plugging in cords", "sentence": "At the museum, Misha tried plugging cords into an old switchboard to connect two callers."},
+        {"word": "eavesdrop", "syllables": "eaves-drop", "definition": "to listen secretly to other people's private conversation", "sentence": "Rui knew it was rude to eavesdrop, so he left the room while Misha talked on the phone."},
+        {"word": "simultaneous", "syllables": "si-mul-ta-ne-ous", "definition": "happening or done at exactly the same time", "sentence": "Misha and Rui gave simultaneous answers, shouting \"Brantford!\" at the very same moment."},
+        {"word": "controversy", "syllables": "con-tro-ver-sy", "definition": "a strong public disagreement that people argue about, often for a long time", "sentence": "Rui read about the controversy over who really invented the telephone first."},
+        {"word": "telegraph", "syllables": "tel-e-graph", "definition": "an old system for sending messages over wires as electric clicks in a code, such as Morse code", "sentence": "Misha tapped out her name in Morse code on a model telegraph."},
+        {"word": "innovation", "syllables": "in-no-va-tion", "definition": "a new idea, method or invention, or the act of creating one", "sentence": "Rui said the smartphone was the biggest innovation since Bell's first telephone."},
+        {"word": "oscillate", "syllables": "os-cil-late", "definition": "to move back and forth again and again in a steady rhythm", "sentence": "Misha watched the thin metal diaphragm oscillate when she hummed into the cup."}
+      ]
     }
   ]
 }
