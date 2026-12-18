@@ -1215,6 +1215,21 @@
         {"word": "subcutaneous", "syllables": "sub-cu-ta-ne-ous", "definition": "located just under the skin", "sentence": "Misha learned that a subcutaneous layer of fat helps keep the body warm in winter."},
         {"word": "laceration", "syllables": "lac-er-a-tion", "definition": "a deep cut or tear in the skin", "sentence": "The doctor cleaned the laceration on Rui's hand before closing it with three stitches."}
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "words": [
+        {"word": "polyp", "syllables": "pol-yp", "definition": "a tiny, soft-bodied marine animal related to jellyfish that builds a hard limestone cup on a coral reef", "sentence": "Ace peered through his mask and spotted a tiny coral polyp waving its tentacles at night."},
+        {"word": "atoll", "syllables": "at-oll", "definition": "a ring-shaped coral reef or chain of islands enclosing a shallow central lagoon", "sentence": "Rui traced a circular Pacific atoll on the map and explained how Charles Darwin solved its mystery."},
+        {"word": "lagoon", "syllables": "la-goon", "definition": "a shallow, calm body of coastal water sheltered from the open ocean by a reef or sandbar", "sentence": "Misha paddled his kayak across the turquoise lagoon while watching sea turtles glide below."},
+        {"word": "marine", "syllables": "ma-rine", "definition": "relating to the sea or ocean and the living things found in it", "sentence": "Ace hopes to study both medicine and marine biology so he can understand life on land and underwater."},
+        {"word": "mutualism", "syllables": "mu-tu-al-ism", "definition": "a close partnership between two different species in which both sides benefit", "sentence": "Rui gave a clear example of mutualism: coral polyps shelter algae, and the algae share food with the coral."},
+        {"word": "fluorescent", "syllables": "fluo-res-cent", "definition": "glowing brightly with vivid colour when absorbing and re-emitting light", "sentence": "Under the blue dive lamp, Misha gasped as the fluorescent coral branches lit up in neon green and pink."},
+        {"word": "biodiversity", "syllables": "bi-o-di-ver-si-ty", "definition": "the rich variety of different plants, animals, and other living things in a habitat or on Earth", "sentence": "Even though coral reefs cover less than one percent of the sea floor, their biodiversity is extraordinary."},
+        {"word": "acidification", "syllables": "a-cid-i-fi-ca-tion", "definition": "the process of ocean water becoming more acidic as it absorbs extra carbon dioxide from the air", "sentence": "Ace learned that ocean acidification makes it harder for coral polyps to build strong limestone skeletons."},
+        {"word": "degradation", "syllables": "deg-ra-da-tion", "definition": "the wearing down or decline in the health and quality of an environment or habitat", "sentence": "Warming seas, plastic waste, and overfishing all speed up the degradation of tropical reefs."},
+        {"word": "restoration", "syllables": "res-to-ra-tion", "definition": "the work of repairing and bringing a damaged ecosystem or structure back to health", "sentence": "Rui and Misha built a model underwater coral nursery for their class project on reef restoration."}
+      ]
     }
   ]
 }
