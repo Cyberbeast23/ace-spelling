@@ -1230,6 +1230,21 @@
         {"word": "degradation", "syllables": "deg-ra-da-tion", "definition": "the wearing down or decline in the health and quality of an environment or habitat", "sentence": "Warming seas, plastic waste, and overfishing all speed up the degradation of tropical reefs."},
         {"word": "restoration", "syllables": "res-to-ra-tion", "definition": "the work of repairing and bringing a damaged ecosystem or structure back to health", "sentence": "Rui and Misha built a model underwater coral nursery for their class project on reef restoration."}
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "words": [
+        {"word": "archaeology", "syllables": "ar-chae-ol-o-gy", "definition": "the scientific study of human history by digging up and examining ancient artefacts and structures", "sentence": "Ace wants to learn how archaeology uncovers clues about daily life in ancient Pompeii."},
+        {"word": "pumice", "syllables": "pum-ice", "definition": "a very light, bubbly volcanic rock formed when frothy lava cools rapidly in the air", "sentence": "Rui held a piece of grey pumice at the museum and was surprised it could float on water."},
+        {"word": "pyroclastic", "syllables": "py-ro-clas-tic", "definition": "describing a fast-moving, scorching cloud of volcanic ash, hot gas, and rock fragments", "sentence": "Misha read the diagram showing how a pyroclastic surge raced down Mount Vesuvius in 79 CE."},
+        {"word": "eyewitness", "syllables": "eye-wit-ness", "definition": "a person who personally saw an event happen and can describe it from direct experience", "sentence": "Pliny the Younger was a 17-year-old eyewitness who wrote two famous letters about the eruption."},
+        {"word": "chronicle", "syllables": "chron-i-cle", "definition": "a detailed written record of historical events told in the order they occurred", "sentence": "Ace and Rui studied a chronicle of Roman history to place the eruption of Vesuvius on their timeline."},
+        {"word": "catastrophe", "syllables": "ca-tas-tro-phe", "definition": "a sudden disaster that causes widespread damage, loss, or suffering", "sentence": "Although the 79 CE eruption was a terrible catastrophe, the deep ash preserved Pompeii for centuries."},
+        {"word": "carbonized", "syllables": "car-bon-ized", "definition": "turned into dark, fragile charcoal by intense heat without burning completely to ash", "sentence": "Scientists are using X-ray scans to read carbonized scrolls from Herculaneum without unrolling them."},
+        {"word": "colonnade", "syllables": "col-on-nade", "definition": "a long row of evenly spaced columns supporting a roof or covered walkway", "sentence": "Misha sketched the stone colonnade that once framed the sunny central forum of Pompeii."},
+        {"word": "antiquity", "syllables": "an-tiq-ui-ty", "definition": "the distant ancient past, especially the era of ancient Greece and Rome", "sentence": "Walking down a paved street in Pompeii feels like stepping straight back into antiquity."},
+        {"word": "unearth", "syllables": "un-earth", "definition": "to dig up from the ground or bring something long hidden to light", "sentence": "Careful teams still unearth painted walls and everyday Roman pottery beneath layers of hardened ash."}
+      ]
     }
   ]
 }
