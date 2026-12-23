@@ -1290,6 +1290,21 @@
         {"word": "mountainous", "syllables": "moun-tain-ous", "definition": "having many mountains", "sentence": "British Columbia is a mountainous province, so search and rescue teams train for steep, rugged terrain."},
         {"word": "resourceful", "syllables": "re-source-ful", "definition": "good at finding clever ways to solve problems, especially in difficult situations", "sentence": "Misha was resourceful and used a bright jacket to make the group easier to spot from the air."}
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "words": [
+        {"word": "beacon", "syllables": "bea-con", "definition": "a light or other signal that guides people, especially ships or aircraft", "sentence": "Ace saw the beacon of the lighthouse flashing across the dark sea."},
+        {"word": "lantern", "syllables": "lan-tern", "definition": "a case, often with glass sides, that holds and protects a light", "sentence": "Rui learned that the huge lamp at the top of a lighthouse is kept inside a glass lantern room."},
+        {"word": "illuminate", "syllables": "il-lu-mi-nate", "definition": "to light up something or make it bright", "sentence": "The lighthouse beam can illuminate the waves and the rocks near the shore."},
+        {"word": "foghorn", "syllables": "fog-horn", "definition": "a device that makes a loud, deep sound to warn ships in foggy weather", "sentence": "When thick fog rolled in, Misha heard the foghorn booming from the lighthouse."},
+        {"word": "navigate", "syllables": "nav-i-gate", "definition": "to plan and follow a route, especially for a ship, aircraft, or vehicle", "sentence": "Ace explained how sailors use lighthouses, charts, and compasses to navigate safely along the coast."},
+        {"word": "shipwreck", "syllables": "ship-wreck", "definition": "the destruction of a ship at sea, or the wreck of a ship that has sunk or broken apart", "sentence": "Rui read about a shipwreck that happened on the rocky coast before the lighthouse was built."},
+        {"word": "prism", "syllables": "prism", "definition": "a transparent solid, often made of glass, that can bend and split light", "sentence": "Misha discovered that a Fresnel lens uses rings of glass prisms to bend light into a strong beam."},
+        {"word": "sentinel", "syllables": "sen-ti-nel", "definition": "a guard or lookout that watches for danger", "sentence": "Ace described the tall lighthouse as a silent sentinel watching over sailors at night."},
+        {"word": "seafarer", "syllables": "sea-far-er", "definition": "a person who travels or works on the sea, such as a sailor", "sentence": "For centuries, every seafarer on the coast was grateful for the lighthouse's guiding light."},
+        {"word": "promontory", "syllables": "prom-on-to-ry", "definition": "a high point of land that juts out into the sea", "sentence": "Rui and Misha climbed the rocky promontory to get a closer look at the lighthouse."}
+      ]
     }
   ]
 }
