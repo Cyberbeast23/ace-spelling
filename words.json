@@ -1305,6 +1305,21 @@
         {"word": "seafarer", "syllables": "sea-far-er", "definition": "a person who travels or works on the sea, such as a sailor", "sentence": "For centuries, every seafarer on the coast was grateful for the lighthouse's guiding light."},
         {"word": "promontory", "syllables": "prom-on-to-ry", "definition": "a high point of land that juts out into the sea", "sentence": "Rui and Misha climbed the rocky promontory to get a closer look at the lighthouse."}
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "words": [
+        {"word": "radiology", "syllables": "ra-di-ol-o-gy", "definition": "the branch of medicine that uses X-rays, ultrasound, and other scans to look inside the body", "sentence": "Ace wants to learn about radiology so he can read medical scans when he becomes a doctor."},
+        {"word": "ultrasound", "syllables": "ul-tra-sound", "definition": "a medical scan that uses harmless high-frequency sound waves to make live images inside the body", "sentence": "The doctor used an ultrasound probe to watch the patient's beating heart valve on the screen."},
+        {"word": "diagnostic", "syllables": "di-ag-nos-tic", "definition": "helping to identify a disease, injury, or medical problem", "sentence": "A clear diagnostic image helps clinicians choose the safest treatment right away."},
+        {"word": "clinician", "syllables": "cli-ni-cian", "definition": "a doctor, nurse, or other health professional who works directly with patients", "sentence": "The clinician explained Rui's wrist scan step by step so he would not feel nervous."},
+        {"word": "radiograph", "syllables": "ra-di-o-graph", "definition": "an image produced on film or a digital detector by X-rays passing through the body", "sentence": "Wilhelm Röntgen's first radiograph showed the bones of his wife's hand and her wedding ring."},
+        {"word": "radiation", "syllables": "ra-di-a-tion", "definition": "energy that travels as invisible waves or particles, such as X-rays or sunlight", "sentence": "Lead aprons shield patients from extra radiation during an X-ray scan."},
+        {"word": "contrast", "syllables": "con-trast", "definition": "a clear difference between light and dark areas, or a special liquid that makes organs stand out on a scan", "sentence": "Bright white bones and dark soft tissue create sharp contrast on a chest X-ray."},
+        {"word": "penetrate", "syllables": "pen-e-trate", "definition": "to pass through or into something solid", "sentence": "X-rays penetrate soft skin easily, yet dense bone stops them and casts a bright shadow."},
+        {"word": "detection", "syllables": "de-tec-tion", "definition": "the act of discovering or noticing something hidden", "sentence": "Early detection of a hairline crack helped Rui heal quickly with a light cast."},
+        {"word": "anatomical", "syllables": "an-a-tom-i-cal", "definition": "relating to the physical structure of the body and its organs", "sentence": "Misha was amazed by the anatomical detail of the brain shown on the MRI screen."}
+      ]
     }
   ]
 }
