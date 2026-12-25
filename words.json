@@ -1320,6 +1320,21 @@
         {"word": "detection", "syllables": "de-tec-tion", "definition": "the act of discovering or noticing something hidden", "sentence": "Early detection of a hairline crack helped Rui heal quickly with a light cast."},
         {"word": "anatomical", "syllables": "an-a-tom-i-cal", "definition": "relating to the physical structure of the body and its organs", "sentence": "Misha was amazed by the anatomical detail of the brain shown on the MRI screen."}
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "words": [
+        {"word": "iceberg", "syllables": "ice-berg", "definition": "a huge mass of ice that has broken off a glacier and floats in the ocean", "sentence": "Ace watched a towering iceberg drift past the Newfoundland coast, with most of its ice hidden underwater."},
+        {"word": "glacial", "syllables": "gla-cial", "definition": "relating to glaciers or to ice formed from packed snow on land", "sentence": "Rui learned that glacial ice is squeezed so tightly that most of its air bubbles are pressed out."},
+        {"word": "calving", "syllables": "calv-ing", "definition": "the breaking off of large chunks of ice from the edge of a glacier or ice shelf", "sentence": "The scientists filmed the calving of a Greenland glacier as a huge chunk splashed into the sea."},
+        {"word": "buoyant", "syllables": "buoy-ant", "definition": "able to float on a liquid", "sentence": "Misha dropped an ice cube into a glass of water and saw that it was buoyant because ice is less dense than water."},
+        {"word": "crevasse", "syllables": "cre-vasse", "definition": "a deep crack in the surface of a glacier", "sentence": "Ace read that a crevasse can open when a glacier bends as it creeps over bumpy ground."},
+        {"word": "freshwater", "syllables": "fresh-wa-ter", "definition": "water that is not salty, such as the water in lakes, rivers, and melted snow", "sentence": "Because an iceberg begins as snow on land, it is made of freshwater ice, not salty seawater."},
+        {"word": "colossal", "syllables": "co-los-sal", "definition": "extremely large; enormous", "sentence": "Rui was amazed by the colossal iceberg, which stood taller than a ten-storey building."},
+        {"word": "frigid", "syllables": "frig-id", "definition": "extremely cold", "sentence": "Misha zipped up his warmest jacket before stepping outside into the frigid spring wind."},
+        {"word": "salinity", "syllables": "sa-lin-i-ty", "definition": "the amount of salt dissolved in water", "sentence": "The salinity of seawater makes it slightly denser than fresh water, which affects how high an iceberg floats."},
+        {"word": "submerge", "syllables": "sub-merge", "definition": "to go or stay under the surface of water", "sentence": "Ace explained that most of an iceberg will submerge, leaving only the tip visible above the waves."}
+      ]
     }
   ]
 }
