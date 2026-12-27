@@ -1350,6 +1350,21 @@
         {"word": "hospitality", "syllables": "hos-pi-tal-i-ty", "definition": "friendly and generous behaviour toward guests or visitors", "sentence": "Ace showed hospitality by offering Rui and Misha water after their long walk."},
         {"word": "corroborate", "syllables": "cor-rob-o-rate", "definition": "to confirm or support a statement with additional evidence", "sentence": "Rui used a second historical source to corroborate the traveller's account."}
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "words": [
+        {"word": "nacelle", "syllables": "na-celle", "definition": "The housing at the top of a wind turbine tower that contains machinery such as the generator", "sentence": "Ace pointed to the nacelle at the top of the wind turbine."},
+        {"word": "anemometer", "syllables": "a-ne-mom-e-ter", "definition": "An instrument used to measure wind speed", "sentence": "Ace and Rui used an anemometer to measure the speed of the wind."},
+        {"word": "intermittent", "syllables": "in-ter-mit-tent", "definition": "Stopping and starting at intervals rather than continuing steadily", "sentence": "Misha noticed that the intermittent breeze made Ace's model turbine start and stop."},
+        {"word": "transmission", "syllables": "trans-mis-sion", "definition": "The process of carrying or sending something, such as electricity, from one place to another", "sentence": "Ace drew a diagram showing the transmission of electricity from a wind farm to homes."},
+        {"word": "composite", "syllables": "com-pos-ite", "definition": "Made by combining two or more different materials", "sentence": "Ace explained to Rui that many turbine blades are made from a strong composite material."},
+        {"word": "maintenance", "syllables": "main-te-nance", "definition": "Regular work done to keep something in good condition", "sentence": "Misha helped Ace plan a maintenance schedule for their model wind turbines."},
+        {"word": "durability", "syllables": "du-ra-bil-i-ty", "definition": "The ability to last a long time without becoming damaged or worn out", "sentence": "Ace tested the durability of his turbine blades by running the fan for ten minutes."},
+        {"word": "favourable", "syllables": "fa-vour-a-ble", "definition": "Helpful, suitable, or showing approval", "sentence": "Rui told Ace that the steady winds created favourable conditions for testing their turbine."},
+        {"word": "fluctuation", "syllables": "fluc-tu-a-tion", "definition": "A change that goes up and down or varies irregularly", "sentence": "Ace recorded a fluctuation in wind speed when the breeze suddenly weakened."},
+        {"word": "detrimental", "syllables": "det-ri-men-tal", "definition": "Causing harm or damage", "sentence": "Ace and Misha discussed how poorly placed wind turbines could be detrimental to birds."}
+      ]
     }
   ]
 }
