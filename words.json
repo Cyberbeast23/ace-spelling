@@ -1365,6 +1365,21 @@
         {"word": "fluctuation", "syllables": "fluc-tu-a-tion", "definition": "A change that goes up and down or varies irregularly", "sentence": "Ace recorded a fluctuation in wind speed when the breeze suddenly weakened."},
         {"word": "detrimental", "syllables": "det-ri-men-tal", "definition": "Causing harm or damage", "sentence": "Ace and Misha discussed how poorly placed wind turbines could be detrimental to birds."}
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "words": [
+        {"word": "mangrove", "syllables": "man-grove", "definition": "A tree or shrub that grows along warm coasts in salty or partly salty water", "sentence": "Ace sketched a mangrove whose arching roots stood in the shallow water."},
+        {"word": "wetland", "syllables": "wet-land", "definition": "Land that is covered by water or has very wet soil for much of the time", "sentence": "Rui and Ace watched birds feeding in the wetland."},
+        {"word": "absorb", "syllables": "ab-sorb", "definition": "To take in or soak up a liquid or another substance", "sentence": "The roots of the young tree absorb water from the muddy ground."},
+        {"word": "shoreline", "syllables": "shore-line", "definition": "The edge where land meets a sea, lake, or other body of water", "sentence": "Misha walked with Ace along the shoreline to collect litter."},
+        {"word": "brackish", "syllables": "brack-ish", "definition": "Slightly salty, as when fresh water mixes with seawater", "sentence": "Ace learned that many mangroves thrive in brackish water near river mouths."},
+        {"word": "erosion", "syllables": "e-ro-sion", "definition": "The gradual wearing away of soil or rock by water, wind, or ice", "sentence": "Tangled mangrove roots help protect the coast from erosion."},
+        {"word": "stabilize", "syllables": "sta-bi-lize", "definition": "To make something steady or keep it from changing", "sentence": "Ace planted grasses beside the model mangroves to stabilize the sand."},
+        {"word": "entangled", "syllables": "en-tan-gled", "definition": "Twisted together or caught in a complicated tangle", "sentence": "Rui carefully pointed out a plastic bag entangled in the roots."},
+        {"word": "resilient", "syllables": "re-sil-ient", "definition": "Able to recover quickly from difficulties or damage", "sentence": "The resilient mangrove forest began to grow again after the storm."},
+        {"word": "deforestation", "syllables": "de-for-es-ta-tion", "definition": "The clearing or removal of forests over a large area", "sentence": "Misha explained how deforestation can leave a coastline exposed to strong waves."}
+      ]
     }
   ]
 }
