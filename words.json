@@ -1380,6 +1380,16 @@
         {"word": "resilient", "syllables": "re-sil-ient", "definition": "Able to recover quickly from difficulties or damage", "sentence": "The resilient mangrove forest began to grow again after the storm."},
         {"word": "deforestation", "syllables": "de-for-es-ta-tion", "definition": "The clearing or removal of forests over a large area", "sentence": "Misha explained how deforestation can leave a coastline exposed to strong waves."}
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "words": [
+        {"word": "pirouette", "syllables": "pir-ou-ette", "definition": "A dance turn in which a dancer spins on one foot", "sentence": "Ace completed a graceful pirouette and ended in a perfectly balanced pose."},
+        {"word": "rehearsal", "syllables": "re-hears-al", "definition": "A practice session in which performers prepare for a show", "sentence": "Before the final rehearsal, Ace helped Rui mark where each dancer should stand."},
+        {"word": "accompaniment", "syllables": "ac-com-pa-ni-ment", "definition": "Music that supports a singer, dancer, or other performer", "sentence": "Ace danced to the gentle piano accompaniment while Misha counted the beats."},
+        {"word": "synchronization", "syllables": "syn-chro-ni-za-tion", "definition": "The act of making things happen or move together at the same time", "sentence": "Ace led the dancers through the final jump, praising the excellent synchronization of the whole group."},
+        {"word": "repertoire", "syllables": "rep-er-toire", "definition": "A collection of dances, songs, or other works that a performer has learned and can perform", "sentence": "Ace added a new classical dance to his repertoire after learning all its steps."}
+      ]
     }
   ]
 }
