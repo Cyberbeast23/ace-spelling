@@ -320,6 +320,120 @@
     return acc >= 0.9 ? 3 : acc >= 0.7 ? 2 : 1;
   };
 
+  /* ---------- Look, Say, Cover, Write, Check ---------- */
+  // Practise exactly the chosen day's list (default: the current list).
+  function buildLSCSet(parsed, today, date) {
+    var list = currentList(parsed, today);
+    if (date) list = parsed.lists.filter(function (l) { return l.date === date && l.date <= today; })[0] || null;
+    return {
+      mode: 'lsc', listDate: list ? list.date : today,
+      items: list ? list.words.map(function (e) { return Object.assign({}, e); }) : []
+    };
+  }
+
+  // Align the typed attempt with the correct spelling, including missing and extra letters.
+  function compareSpelling(target, attempt) {
+    var t = normalize(target), a = normalize(attempt);
+    var n = t.length, m = a.length, i, j, dp = [];
+    for (i = 0; i <= n; i++) { dp.push(new Array(m + 1).fill(0)); dp[i][0] = i; }
+    for (j = 0; j <= m; j++) dp[0][j] = j;
+    for (i = 1; i <= n; i++) for (j = 1; j <= m; j++) {
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + (t[i - 1] === a[j - 1] ? 0 : 1));
+    }
+    var out = [];
+    i = n; j = m;
+    while (i > 0 || j > 0) {
+      if (i > 0 && j > 0 && dp[i][j] === dp[i - 1][j - 1] + (t[i - 1] === a[j - 1] ? 0 : 1)) {
+        out.push({ typed: a[j - 1], correct: t[i - 1], status: t[i - 1] === a[j - 1] ? 'match' : 'different' });
+        i--; j--;
+      } else if (i > 0 && dp[i][j] === dp[i - 1][j] + 1) {
+        out.push({ typed: '', correct: t[i - 1], status: 'missing' }); i--;
+      } else {
+        out.push({ typed: a[j - 1], correct: '', status: 'extra' }); j--;
+      }
+    }
+    return out.reverse();
+  }
+
+  function hiddenLSCText(text, word) {
+    if (!text) return '';
+    var out = blankSentence(text, word), needle = word.toLowerCase();
+    // Hide plural forms such as "batteries" for "battery".
+    if (out === text && word.length > 1 && word.toLowerCase().endsWith('y')) {
+      var plural = word.slice(0, -1).toLowerCase() + 'ies';
+      out = text.replace(/[A-Za-z]+/g, function (w) { return w.toLowerCase() === plural ? '_____' : w; });
+    }
+    if (!needle) return out;
+    var at = out.toLowerCase().indexOf(needle), guard = 0;
+    while (at >= 0 && guard++ < 100) {
+      out = out.slice(0, at) + '_____' + out.slice(at + needle.length);
+      at = out.toLowerCase().indexOf(needle);
+    }
+    return out;
+  }
+
+  function LSCSession(set) {
+    this.mode = 'lsc'; this.listDate = set.listDate;
+    this.items = set.items; this.pos = 0;
+    this.step = 'look'; this.draft = ''; this.attempts = 0; this.last = null;
+    this.results = []; this.points = 0; this.firstTryCorrect = 0; this.firstTryTotal = 0;
+  }
+  LSCSession.prototype.current = function () { return this.items[this.pos] || null; };
+  LSCSession.prototype.done = function () { return this.pos >= this.items.length; };
+  LSCSession.prototype.advance = function () {
+    if (this.done()) return false;
+    if (this.step === 'look') this.step = 'say';
+    else if (this.step === 'say') this.step = 'write';
+    else return false;
+    return true;
+  };
+  LSCSession.prototype.check = function (text, state, today) {
+    if (this.done() || this.step !== 'write' || !normalize(text)) return null;
+    var e = this.current(), retry = this.attempts > 0;
+    var correct = normalize(text) === e.key;
+    var pts = correct ? (retry ? 3 : 10) : 0;
+    this.attempts++;
+    this.points += pts;
+    if (!retry) { this.firstTryTotal++; if (correct) this.firstTryCorrect++; }
+    var r = {
+      correct: correct, retry: retry, points: pts, attempt: String(text).trim(),
+      american: !correct && isAmericanVariant(e.key, text)
+    };
+    this.results.push({ key: e.key, correct: correct, retry: retry, attempt: r.attempt });
+    this.last = r; this.draft = r.attempt; this.step = 'check';
+    recordAnswer(state, e.key, correct, today, !retry);
+    state.points += pts;
+    return r;
+  };
+  LSCSession.prototype.retry = function () {
+    if (this.done() || this.step !== 'check' || !this.last || this.last.correct) return false;
+    this.step = 'look'; this.draft = ''; this.last = null;
+    return true;
+  };
+  LSCSession.prototype.next = function () {
+    if (this.done() || this.step !== 'check') return false;
+    this.pos++; this.step = 'look'; this.draft = ''; this.last = null; this.attempts = 0;
+    return true;
+  };
+  LSCSession.prototype.starsEarned = Session.prototype.starsEarned;
+  LSCSession.restore = function (saved) {
+    try {
+      if (!saved || saved.mode !== 'lsc' || !Array.isArray(saved.items) || !saved.items.length) return null;
+      if (!Number.isInteger(saved.pos) || saved.pos < 0 || saved.pos >= saved.items.length) return null;
+      if (['look', 'say', 'write', 'check'].indexOf(saved.step) < 0) return null;
+      if (!saved.items.every(function (e) {
+        return e && ['word', 'key', 'definition', 'sentence', 'syllables'].every(function (k) { return typeof e[k] === 'string'; }) && e.word && e.key;
+      })) return null;
+      if (!Array.isArray(saved.results) || typeof saved.draft !== 'string') return null;
+      if (!['attempts', 'points', 'firstTryCorrect', 'firstTryTotal'].every(function (k) { return typeof saved[k] === 'number' && isFinite(saved[k]) && saved[k] >= 0; })) return null;
+      if (saved.step === 'check' && (!saved.last || typeof saved.last.correct !== 'boolean' || typeof saved.last.attempt !== 'string')) return null;
+      return Object.assign(new LSCSession({ items: saved.items, listDate: saved.listDate }), {
+        pos: saved.pos, step: saved.step, draft: saved.draft, attempts: saved.attempts, last: saved.last,
+        results: saved.results, points: saved.points, firstTryCorrect: saved.firstTryCorrect, firstTryTotal: saved.firstTryTotal
+      });
+    } catch (e) { return null; }
+  };
+
   return {
     localDate: localDate, addDays: addDays, daysBetween: daysBetween, normalize: normalize,
     parseWords: parseWords, currentList: currentList, guessSyllables: guessSyllables, syllableCount: syllableCount,
@@ -327,6 +441,7 @@
     diffLetters: diffLetters, isAmericanVariant: isAmericanVariant,
     emptyState: emptyState, recordAnswer: recordAnswer, isMastered: isMastered, accuracy: accuracy, level: level,
     dayStreak: dayStreak, trickyWords: trickyWords, weightedSample: weightedSample, shuffle: shuffle,
-    reviewWeight: reviewWeight, settingsFor: settingsFor, timerSeconds: timerSeconds, buildSet: buildSet, Session: Session
+    reviewWeight: reviewWeight, settingsFor: settingsFor, timerSeconds: timerSeconds, buildSet: buildSet, Session: Session,
+    buildLSCSet: buildLSCSet, compareSpelling: compareSpelling, hiddenLSCText: hiddenLSCText, LSCSession: LSCSession
   };
 });

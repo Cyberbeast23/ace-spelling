@@ -1,7 +1,9 @@
 // Run: node tests/core.test.js
 const assert = require('assert');
 const C = require('../core.js');
-const data = JSON.parse(require('fs').readFileSync(__dirname + '/../words.json', 'utf8'));
+let data = JSON.parse(require('fs').readFileSync(__dirname + '/../words.json', 'utf8'));
+// Use the original seed list as a stable fixture as daily lists are added.
+data = { lists: data.lists.filter(l => l.date === '2026-09-28') };
 const extra = JSON.parse(JSON.stringify(data));
 extra.lists.unshift({ date: '2026-09-21', words: [
   { word: 'beautiful', definition: 'very pretty', sentence: 'What a beautiful sunset.' },
@@ -73,3 +75,6 @@ t('stars per session', () => {
   P.all.forEach(e => { s.answer(e.word); s.next(); }); assert.equal(s.starsEarned(), 3); assert.equal(s.points, 100);
 });
 console.log(`\nall ${n} tests passed`);
+
+// Also run the Look, Say, Cover, Write, Check tests.
+require('./lsc.test.js');

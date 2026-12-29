@@ -6,7 +6,7 @@
 <title>Ace's Spelling Quest</title>
 <meta name="theme-color" content="#6c4cf5">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261228-lscwc">
 </head>
 <body>
 <header class="topbar">
@@ -33,6 +33,16 @@
       <button class="mode-card challenge" data-mode="challenge" id="btn-challenge">
         <span class="emoji">🏆</span><span class="title">Challenge</span><span class="desc" id="challenge-desc">The hardest words — bonus points!</span>
       </button>
+      <div class="lsc-home">
+        <button type="button" class="mode-card lsc" data-mode="lsc" id="btn-lsc">
+          <span class="emoji" aria-hidden="true">👀</span><span class="lsc-home-text"><span class="title">Look, Say, Cover, Write, Check</span><span class="desc">Study each word, cover it, then spell it from memory!</span></span>
+        </button>
+        <div class="lsc-options">
+          <label for="lsc-day">Word list:</label>
+          <select id="lsc-day"></select>
+          <button type="button" class="small-btn" id="btn-lsc-resume" hidden>Continue saved practice</button>
+        </div>
+      </div>
     </div>
     <div class="pick-day" id="pick-day-wrap" hidden>
       <label for="pick-day">Or practise an earlier list:</label>
@@ -71,6 +81,21 @@
     </div>
   </section>
 
+  <!-- LOOK, SAY, COVER, WRITE, CHECK -->
+  <section id="view-lsc" class="view" aria-label="Look, Say, Cover, Write, Check">
+    <div class="quiz-top">
+      <button type="button" class="small-btn" id="btn-lsc-pause">💾 Pause</button>
+      <div class="progress-bar" id="lsc-progress" role="progressbar" aria-label="Practice progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="lsc-bar"></div></div>
+      <div class="pts" aria-label="Practice points">⭐ <span id="lsc-points">0</span></div>
+    </div>
+    <div class="card" id="lsc-card">
+      <div class="tag" id="lsc-tag"></div>
+      <ol class="lsc-steps" id="lsc-steps" aria-label="Spelling steps"></ol>
+      <div id="lsc-content"></div>
+    </div>
+    <div class="lsc-footer"><button type="button" class="small-btn" id="btn-lsc-stop">Finish this round</button></div>
+  </section>
+
   <!-- RESULTS -->
   <section id="view-results" class="view">
     <div class="card center">
@@ -105,7 +130,7 @@
 </main>
 
 <div id="confetti" aria-hidden="true"></div>
-<script src="core.js"></script>
-<script src="app.js"></script>
+<script src="core.js?v=20261228-lscwc"></script>
+<script src="app.js?v=20261228-lscwc"></script>
 </body>
 </html>

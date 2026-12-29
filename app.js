@@ -88,6 +88,7 @@
     var streak = C.dayStreak(state, today());
     $('home-sub').textContent = streak > 1 ? 'You\u2019re on a ' + streak + '-day streak! 🔥' : 'Ready to spell some words?';
     var earlier = parsed.lists.filter(function (l) { return !list || l.date !== list.date; });
+    renderLSCHome(list);
     $('pick-day-wrap').hidden = !earlier.length;
     $('pick-day').innerHTML = earlier.slice().reverse().map(function (l) { return '<option value="' + l.date + '">' + niceDate(l.date) + '</option>'; }).join('');
   }
@@ -98,6 +99,7 @@
 
   /* ---------- quiz ---------- */
   function start(mode, date) {
+    if (mode === 'lsc') return startLSC(date || null);
     lastMode = mode; lastDate = date || null;
     var set = C.buildSet(mode, parsed, state, today(), { date: date });
     if (!set.items.length) { alert('No words to practise yet!'); return; }
@@ -209,6 +211,9 @@
   function finish() {
     clearInterval(timerId);
     if (synth) synth.cancel();
+    finishWith(session);
+  }
+  function finishWith(session) {
     var stars = session.starsEarned();
     state.stars += stars; state.sessions++; state.best = Math.max(state.best, session.points); save();
     $('quiz-bar').style.width = '100%';
@@ -244,9 +249,218 @@
     }).join('');
   }
 
+  /* ---------- Look, Say, Cover, Write, Check ---------- */
+  var LSC_KEY = 'aceSpelling.lscwc.v1';
+  var lsc = null, lscDate = null;
+  try {
+    var savedLSC = JSON.parse(localStorage.getItem(LSC_KEY));
+    if (savedLSC && savedLSC.version === 1) {
+      lsc = C.LSCSession.restore(savedLSC.session);
+      lscDate = typeof savedLSC.date === 'string' ? savedLSC.date : null;
+    }
+  } catch (e) {}
+
+  function saveLSC() {
+    try {
+      if (lsc && !lsc.done()) localStorage.setItem(LSC_KEY, JSON.stringify({ version: 1, date: lscDate, session: lsc }));
+      else localStorage.removeItem(LSC_KEY);
+    } catch (e) {}
+  }
+  function clearLSC() {
+    lsc = null; lscDate = null; saveLSC();
+    $('lsc-content').innerHTML = '';
+  }
+  function renderLSCHome(list) {
+    var sel = $('lsc-day'), prev = sel.value, t = today();
+    var earlier = parsed.lists.filter(function (l) { return l.date <= t && list && l.date !== list.date; });
+    sel.innerHTML = '<option value="">Today\u2019s Words' + (list ? ' \u2014 ' + esc(niceDate(list.date)) : '') + '</option>' +
+      earlier.slice().reverse().map(function (l) { return '<option value="' + esc(l.date) + '">Earlier list \u2014 ' + esc(niceDate(l.date)) + '</option>'; }).join('');
+    if (prev && earlier.some(function (l) { return l.date === prev; })) sel.value = prev;
+    var resumable = !!(lsc && !lsc.done());
+    $('btn-lsc-resume').hidden = !resumable;
+    if (resumable) $('btn-lsc-resume').textContent = 'Continue saved practice (word ' + (lsc.pos + 1) + ' of ' + lsc.items.length + ')';
+  }
+
+  function startLSC(date) {
+    if (!parsed) return;
+    var set = C.buildLSCSet(parsed, today(), date);
+    if (!set.items.length) { alert('No words to practise yet!'); return; }
+    if (lsc && !lsc.done() && (lsc.results.length || lsc.pos || lsc.step !== 'look' || lsc.draft)) {
+      if (!confirm('Start a new Look, Say, Cover, Write, Check round? Your unfinished practice in this mode will be replaced, but your points will stay.')) return;
+    }
+    clearInterval(timerId);
+    if (synth) synth.cancel();
+    lastMode = 'lsc'; lastDate = date || null;
+    lsc = new C.LSCSession(set); lscDate = date || null;
+    saveLSC(); show('lsc'); renderLSC(true);
+  }
+
+  function lscComparison(e, attempt) {
+    var cols = C.compareSpelling(e.word, attempt);
+    function letter(ch, status, side) {
+      if (!ch) return side === 'typed' ? '<span class="lsc-letter gap" title="Missing letter" aria-hidden="true">\u2013</span>' : '<span class="lsc-letter gap" title="Extra letter" aria-hidden="true">\u2013</span>';
+      var bad = status !== 'match';
+      return '<span class="lsc-letter ' + (bad ? 'wrong' : 'right') + '">' + esc(ch === ' ' ? '\u00a0' : ch) + '</span>';
+    }
+    // Pairs stay aligned and wrap together on small screens.
+    var pairs = cols.map(function (c) {
+      var note = c.status === 'missing' ? 'missing' : c.status === 'extra' ? 'extra' : c.status === 'different' ? 'different' : '';
+      return '<span class="lsc-pair">' + letter(c.typed, c.status, 'typed') + letter(c.correct, c.status, 'correct') +
+        (note ? '<span class="sr-only"> (' + note + ')</span>' : '') + '</span>';
+    }).join('');
+    return '<div class="lsc-compare"><p><b>You typed:</b> ' + esc(attempt) + '</p><p><b>Correct spelling:</b> ' + esc(e.word) + '</p>' +
+      '<p class="lsc-legend">Top row: your spelling. Bottom row: correct spelling. Marked letters are different, missing or extra.</p>' +
+      '<div class="lsc-pairs" role="img" aria-label="' + esc('You typed ' + attempt + '. Correct spelling: ' + e.word.split('').join(' ') + '.') + '">' + pairs + '</div></div>';
+  }
+
+  function lscDetails(e, hidden) {
+    var def = e.definition;
+    if (hidden && def.toLowerCase().indexOf(e.key) >= 0) def = C.hiddenLSCText(def, e.word);
+    var sentence = hidden ? C.hiddenLSCText(e.sentence, e.word) : e.sentence;
+    return '<p class="definition"><b>Meaning:</b> ' + esc(def) + '</p>' +
+      (sentence ? '<p class="sentence">' + esc(sentence) + '</p>' : '');
+  }
+  function lscStudy(e) {
+    return '<div class="lsc-study"><div class="lsc-word">' + esc(e.word) + '</div>' +
+      (e.syllables ? '<div class="lsc-syllables">' + esc(e.syllables.split('-').join(' \u2022 ')) + '</div>' : '') + '</div>' +
+      lscDetails(e, false);
+  }
+  function lscSpeech() {
+    return '<div class="speak-row">' +
+      '<button type="button" class="speak big" id="lsc-hear">🔊 Hear word</button>' +
+      '<button type="button" class="speak" id="lsc-slow">🐢 Slow</button>' +
+      '<button type="button" class="speak" id="lsc-sentence">💬 Sentence</button></div>' +
+      (!synth ? '<p class="speech-warn">🔇 This browser can\u2019t read words aloud. Say the word yourself, or ask a grown-up to read it.</p>' : '');
+  }
+
+  function renderLSC(focus) {
+    if (!lsc || lsc.done()) return;
+    var e = lsc.current(), step = lsc.step, names = ['Look', 'Say', 'Cover', 'Write', 'Check'];
+    var current = { look: 0, say: 1, write: 3, check: 4 }[step];
+    var doneWords = lsc.pos + (step === 'check' ? 1 : 0);
+    var pct = doneWords / lsc.items.length * 100;
+    $('lsc-bar').style.width = pct + '%';
+    $('lsc-progress').setAttribute('aria-valuenow', String(Math.round(pct)));
+    $('lsc-points').textContent = lsc.points;
+    $('lsc-tag').className = 'tag' + (lsc.attempts && step !== 'check' ? ' retry' : '');
+    $('lsc-tag').textContent = 'Word ' + (lsc.pos + 1) + ' of ' + lsc.items.length + ' \u2022 ' + niceDate(lsc.listDate) +
+      (lsc.attempts && step !== 'check' ? ' \u2022 Try again' : '');
+    $('lsc-steps').innerHTML = names.map(function (name, i) {
+      return '<li class="' + (i < current ? 'done' : i === current ? 'current' : '') + '"' + (i === current ? ' aria-current="step"' : '') + '>' +
+        '<span class="lsc-num" aria-hidden="true">' + (i < current ? '✓' : i + 1) + '</span><span>' + name + '</span></li>';
+    }).join('');
+
+    var html = '', title = '';
+    $('lsc-card').classList.remove('shake');
+    if (step === 'look') {
+      title = '👀 Look at the word';
+      html = lscStudy(e) + '<p class="lsc-tip">Study how the word looks and remember the order of its letters.</p>' +
+        '<button type="button" class="go next" id="lsc-to-say">I looked at it. Now say it ➜</button>';
+    } else if (step === 'say') {
+      title = '🗣️ Say the word';
+      html = lscStudy(e) + lscSpeech() + '<p class="lsc-tip">Listen, then say the word aloud. Try spelling it aloud too!</p>' +
+        '<button type="button" class="go next" id="lsc-cover">🙈 Cover &amp; Write</button>';
+    } else if (step === 'write') {
+      title = '✏️ Write the word from memory';
+      html = '<div class="lsc-study lsc-covered">🙈 The word is covered</div>' + lscDetails(e, true) +
+        '<form id="lsc-form" autocomplete="off"><label for="lsc-answer">Your spelling</label>' +
+        '<div class="lsc-input-row"><input id="lsc-answer" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="100" placeholder="Type the word here">' +
+        '<button type="submit" class="go" id="lsc-check">Check ✔</button></div><p class="lsc-error" id="lsc-error" role="status"></p></form>';
+    } else if (step === 'check') {
+      var r = lsc.last, last = lsc.pos + 1 >= lsc.items.length;
+      title = r.correct ? '🎉 ' + pick(CHEERS) : 'Check your spelling';
+      if (r.correct) {
+        html = '<div class="feedback good" role="status"><div class="lsc-word lsc-good">' + esc(e.word) + '</div>' +
+          '<p>You spelled it correctly! +' + r.points + ' points</p></div>';
+      } else {
+        html = '<div class="feedback bad" role="status"><p><b>' +
+          (r.american ? '🇨🇦 So close! That\u2019s the American spelling. In Canada we write it like this:' : 'Good try! Compare the letters and try again, or go on to the next word.') +
+          '</b></p>' + lscComparison(e, r.attempt) + '</div>';
+      }
+      html += '<div class="lsc-actions">' +
+        (!r.correct ? '<button type="button" class="go" id="lsc-retry">🔁 Try again (Look &amp; Cover)</button>' : '') +
+        '<button type="button" class="go next" id="lsc-next">' + (last ? 'See results 🏁' : 'Next ➜') + '</button></div>';
+    }
+    $('lsc-content').innerHTML = '<h2 id="lsc-heading" tabindex="-1">' + esc(title) + '</h2>' + html;
+
+    function on(id, event, fn) { var el = $(id); if (el) el[event] = fn; }
+    on('lsc-to-say', 'onclick', function () { if (lsc.step === 'look' && lsc.advance()) { saveLSC(); renderLSC(true); } });
+    on('lsc-hear', 'onclick', function () { if (synth) say([e.word], 0.85); });
+    on('lsc-slow', 'onclick', function () { if (synth) say([e.word, e.syllables.replace(/-/g, ', ')], 0.55); });
+    on('lsc-sentence', 'onclick', function () { if (synth) say([e.sentence || e.word], 0.85); });
+    on('lsc-cover', 'onclick', function () {
+      if (lsc.step !== 'say') return;
+      if (synth) synth.cancel();
+      lsc.advance(); saveLSC(); renderLSC(true);
+    });
+    on('lsc-answer', 'oninput', function () {
+      if (!lsc || lsc.step !== 'write') return;
+      lsc.draft = $('lsc-answer').value; $('lsc-error').textContent = ''; saveLSC();
+    });
+    if ($('lsc-answer')) $('lsc-answer').value = lsc.draft;
+    on('lsc-form', 'onsubmit', function (ev) {
+      ev.preventDefault();
+      if (!lsc || lsc.step !== 'write') return;
+      var text = $('lsc-answer').value;
+      if (!C.normalize(text)) {
+        $('lsc-error').textContent = 'Type the word first, then press Check.';
+        $('lsc-answer').focus(); return;
+      }
+      var result = lsc.check(text, state, today());
+      if (!result) return;
+      save(); saveLSC(); renderLSC(true);
+      if (result.correct) { tone([660, 880, 1175]); confetti(); }
+      else { tone([330, 262]); $('lsc-card').classList.add('shake'); }
+    });
+    on('lsc-retry', 'onclick', function () {
+      if (!lsc || !lsc.retry()) return;
+      if (synth) synth.cancel();
+      saveLSC(); renderLSC(true);
+    });
+    on('lsc-next', 'onclick', function () {
+      if (!lsc || !lsc.next()) return;
+      if (synth) synth.cancel();
+      if (lsc.done()) return finishLSC();
+      saveLSC(); renderLSC(true);
+    });
+    if (focus) {
+      var target = step === 'write' ? $('lsc-answer') : step === 'check' ? $('lsc-next') : $('lsc-heading');
+      if (step === 'check' && !lsc.last.correct) target = $('lsc-heading');
+      if (target) target.focus({ preventScroll: true });
+    }
+  }
+
+  function finishLSC() {
+    if (!lsc) return;
+    var finished = lsc;
+    clearInterval(timerId);
+    if (synth) synth.cancel();
+    clearLSC();
+    lastMode = 'lsc';
+    lastDate = finished.listDate && C.currentList(parsed, today()) && finished.listDate !== C.currentList(parsed, today()).date ? finished.listDate : null;
+    finishWith(finished);
+  }
+
+  $('btn-lsc-resume').onclick = function () {
+    if (!lsc || lsc.done()) return;
+    clearInterval(timerId);
+    lastMode = 'lsc'; lastDate = lscDate;
+    show('lsc'); renderLSC(true);
+  };
+  $('btn-lsc-pause').onclick = function () {
+    saveLSC(); if (synth) synth.cancel(); show('home');
+  };
+  $('btn-lsc-stop').onclick = function () {
+    if (!lsc) { show('home'); return; }
+    if (lsc.results.length) finishLSC();
+    else {
+      clearLSC(); if (synth) synth.cancel(); show('home');
+    }
+  };
+
   /* ---------- wiring ---------- */
-  document.querySelectorAll('.tab').forEach(function (t) { t.onclick = function () { if (session && !session.done() && $('view-quiz').classList.contains('active') && !confirm('Stop this round?')) return; clearInterval(timerId); show(t.dataset.view); }; });
-  document.querySelectorAll('.mode-card').forEach(function (b) { b.onclick = function () { start(b.dataset.mode); }; });
+  document.querySelectorAll('.tab').forEach(function (t) { t.onclick = function () { if ($('view-lsc').classList.contains('active')) { saveLSC(); if (synth) synth.cancel(); show(t.dataset.view); return; } if (session && !session.done() && $('view-quiz').classList.contains('active') && !confirm('Stop this round?')) return; clearInterval(timerId); show(t.dataset.view); }; });
+  document.querySelectorAll('.mode-card').forEach(function (b) { b.onclick = function () { if (b.dataset.mode === 'lsc') start('lsc', $('lsc-day').value || null); else start(b.dataset.mode); }; });
   $('btn-pick-day').onclick = function () { start('today', $('pick-day').value); };
   $('btn-say-word').onclick = function () { sayWord(false); $('answer').focus(); };
   $('btn-say-slow').onclick = function () { sayWord(true); $('answer').focus(); };
@@ -256,12 +470,12 @@
   $('btn-quit').onclick = function () { clearInterval(timerId); if (synth) synth.cancel(); if (session.results.length) finish(); else show('home'); };
   $('btn-again').onclick = function () { start(lastMode, lastDate); };
   $('btn-home').onclick = function () { show('home'); };
-  $('btn-reset').onclick = function () { if (confirm('Erase all progress on this device? This can\u2019t be undone.')) { state = C.emptyState(); save(); renderProgress(); } };
+  $('btn-reset').onclick = function () { if (confirm('Erase all progress on this device? This can\u2019t be undone.')) { state = C.emptyState(); clearLSC(); save(); renderProgress(); } };
   if (!synth) $('speech-warn').hidden = false;
 
   fetch('words.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) { parsed = C.parseWords(data); renderHome(); window.__aceReady = true; })
     .catch(function (err) { $('home-sub').textContent = 'Oops, couldn\u2019t load the words (' + err.message + '). Try refreshing!'; window.__aceError = String(err); });
 
-  window.AceApp = { get state() { return state; }, get session() { return session; }, start: start };
+  window.AceApp = { get state() { return state; }, get session() { return session; }, get lsc() { return lsc; }, start: start };
 })();
