@@ -1410,6 +1410,16 @@
         {"word": "discrepancy", "syllables": "dis-crep-an-cy", "definition": "A difference between two or more things that are expected to agree", "sentence": "Ace noticed a discrepancy between the time on his watch and the time on the kitchen clock."},
         {"word": "indispensable", "syllables": "in-dis-pen-sa-ble", "definition": "Absolutely necessary; impossible to do without", "sentence": "Accurate atomic clocks are indispensable to the satellites that guide GPS receivers."}
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "words": [
+        {"word": "exoskeleton", "syllables": "ex-o-skel-e-ton", "definition": "A hard outer covering that supports and protects an animal such as an insect", "sentence": "Ace examined the exoskeleton of a millipede crawling across a damp log."},
+        {"word": "vegetation", "syllables": "veg-e-ta-tion", "definition": "Plants as a whole, especially those growing in one area", "sentence": "Rui drew the thick vegetation of a prehistoric swamp, including tall trees and ferns."},
+        {"word": "accumulated", "syllables": "ac-cu-mu-la-ted", "definition": "Gathered or built up gradually over time", "sentence": "Dead leaves accumulated in the wet ground while Ace and Misha imagined an ancient forest."},
+        {"word": "compressed", "syllables": "com-pressed", "definition": "Pressed together into a smaller space", "sentence": "Ace explained how buried plant material was compressed and eventually became coal."},
+        {"word": "perennial", "syllables": "pe-ren-ni-al", "definition": "Lasting through many years; a plant that lives for more than two years", "sentence": "Misha planted a perennial fern in the garden so that he and Ace could watch it grow each year."}
+      ]
     }
   ]
 }
