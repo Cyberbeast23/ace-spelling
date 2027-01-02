@@ -1420,6 +1420,16 @@
         {"word": "compressed", "syllables": "com-pressed", "definition": "Pressed together into a smaller space", "sentence": "Ace explained how buried plant material was compressed and eventually became coal."},
         {"word": "perennial", "syllables": "pe-ren-ni-al", "definition": "Lasting through many years; a plant that lives for more than two years", "sentence": "Misha planted a perennial fern in the garden so that he and Ace could watch it grow each year."}
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "words": [
+        {"word": "fragrance", "syllables": "fra-grance", "definition": "A pleasant or sweet smell", "sentence": "Ace noticed the fragrance of lavender as he walked through the garden."},
+        {"word": "pungent", "syllables": "pun-gent", "definition": "Having a strong, sharp smell or taste", "sentence": "Rui pinched his nose when Ace cut an onion that gave off a pungent smell."},
+        {"word": "perception", "syllables": "per-cep-tion", "definition": "The way the brain recognizes and interprets information from the senses", "sentence": "Ace's blocked nose changed his perception of the soup's flavour."},
+        {"word": "olfactory", "syllables": "ol-fac-to-ry", "definition": "Relating to the sense of smell", "sentence": "Ace drew a diagram showing how olfactory nerve cells send signals to the brain."},
+        {"word": "reminiscent", "syllables": "rem-i-nis-cent", "definition": "Reminding someone of something else", "sentence": "Misha found an orange peel with a scent reminiscent of the cake Ace had baked."}
+      ]
     }
   ]
 }
